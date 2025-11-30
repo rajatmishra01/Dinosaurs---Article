@@ -1,0 +1,30 @@
+.title{
+    background-color: maroon;
+    color: cornsilk;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    margin:0px auto 25px auto;
+    text-align: center;
+    width: 400px;
+
+}
+
+.content{
+    background-color: antiquewhite;
+    width: 600px;
+    padding: 60px;
+    border: 5px solid red;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+.foot{
+    background-color: maroon;
+    color: cornsilk;
+    text-align: center;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    margin-top: 25px;
+
+}
